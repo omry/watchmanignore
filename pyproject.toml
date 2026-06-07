@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "watchmanignore"
+version = "0.1.0"
+description = "Generate conservative Watchman ignore_dirs from .gitignore files."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Omry Yadan" },
+]
+
+[project.scripts]
+watchmanignore = "watchmanignore:main"
+
+[tool.setuptools]
+py-modules = ["watchmanignore"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
